@@ -47,3 +47,7 @@ frontend/build/
 *.log
 .cache/
 .pycache/
+
+# Local FIRETRACK datasets and databases
+data/
+
